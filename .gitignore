@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/mcp-server/node_modules/
+
+# Build outputs
+frontend/build/
+dist/
+*.zip
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Terraform
+infrastructure/.terraform/
+infrastructure/*.tfstate
+infrastructure/*.tfstate.*
+infrastructure/*.tfvars
+infrastructure/.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# AWS
+.aws-sam/
+samconfig.toml
+
+# Lambda deployment packages
+lambda_function.zip
+
+# Misc
+.cache/
+tmp/
+temp/
+*.bak
+BD3-Dataset/
